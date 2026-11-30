@@ -181,7 +181,7 @@ def main(argv=None):
     pj.add_argument("--orcamento", type=float, required=True)
     pj.add_argument("--ticket", type=float, required=True)
     pj.add_argument("--margem", type=float, required=True, help="fração, ex.: 0.40")
-    for campo, ajuda in [("cpm", "R$"), ("ctr", "%"), ("conv-lp", "% clique→lead"), ("fechamento", "% lead→venda")]:
+    for campo, ajuda in [("cpm", "R$"), ("ctr", "%%"), ("conv-lp", "%% clique→lead"), ("fechamento", "%% lead→venda")]:
         pj.add_argument(f"--{campo}", type=float, nargs=3, required=True,
                         metavar=("CONSERVADOR", "REALISTA", "OTIMISTA"), help=ajuda)
 
