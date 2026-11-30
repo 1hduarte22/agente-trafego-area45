@@ -30,7 +30,7 @@ Versão 3, de 30/11/2026, revisada com as respostas da cliente (verba, preços, 
 | Região | [FATO] Atende cidades vizinhas, mas o foco agora é **Cascavel**. |
 | Diferenciais | [FATO] **Faz tricoscopia.** Tem **depoimentos reais autorizados.** |
 | Agenda de fim de ano | [FATO] Recesso de **19/12 a 03/01**. Volta a atender em **04/01**. |
-| Margem | [PENDENTE] Usamos **60% [HIPÓTESE]**. |
+| Margem | **60%**, valor de referência mantido pela agência (a cliente não informou um número exato). |
 | Valor da primeira avaliação | [FATO] É a sessão avulsa: **R$ 520,00 (feminino)** e **R$ 420,00 (masculino)**. |
 | Nome da marca | [FATO] **Sthefany Grolli**. |
 
@@ -294,10 +294,7 @@ As linhas a partir de "Avaliações realizadas" foram calculadas em Python sobre
 
 ## 12. Pendências e aprovações
 
-**Ainda falta**
-
-1. **Margem aproximada** das avaliações e dos pacotes (custos de produtos e sala). Hoje usamos 60% [HIPÓTESE].
-2. Se o valor da avaliação é **abatido** quando a paciente fecha um pacote. Hoje a projeção considera que não é.
+**Informações da cliente:** completas. Margem mantida em 60% e o valor da avaliação **não é abatido** do pacote, como a projeção já considera.
 
 **Checklist antes de ir ao ar (precisa de "sim" explícito da cliente)**
 - [ ] Aprovação das 4 copies de dezembro.

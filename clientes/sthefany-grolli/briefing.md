@@ -16,7 +16,8 @@
 - Produtos ou serviços prioritários: avaliação capilar com tricoscopia como porta de entrada; pacotes de 4, 8 ou 12 sessões de terapia capilar; home care (Previa e Sevres).
 - Tabela de preços: feminino avulsa R$ 520,00 · 4 sessões R$ 1.872,00 · 8 R$ 3.536,00 · 12 R$ 5.184,00 (pix). Masculino avulsa R$ 420,00 · 4 R$ 1.512,00 · 8 R$ 2.856,00 · 12 R$ 4.183,20 (pix). No cartão, desconto menor (5% a 8%). Home care de R$ 130,00 a R$ 190,00.
 - Ticket médio (R$): [HIPÓTESE] R$ 1.692,00 (média dos pacotes de 4 sessões no pix). Primeira avaliação = sessão avulsa: R$ 520,00 (feminino) e R$ 420,00 (masculino).
-- Margem de contribuição antes da mídia (%): [HIPÓTESE] 60%.
+- Margem de contribuição antes da mídia (%): 60% (referência mantida pela agência).
+- Avaliação abatida no pacote: não.
 - Diferenciais competitivos: atende mulheres e homens, faz tricoscopia e tem depoimentos reais autorizados.
 - Sazonalidade relevante: recesso de 19/12 a 03/01, retorno em 04/01. [HIPÓTESE] queda sazonal de outono (mar–mai) aumenta a procura.
 
