@@ -1,4 +1,4 @@
-# Agente de Tráfego — Área 45 Marketing
+# Agente de Tráfego — F7 Marketing
 
 Gestor de tráfego sênior em forma de agente para o Claude Code. Um único agente atende **todos os clientes da agência**, com contexto, dados e credenciais separados por cliente.
 
@@ -7,7 +7,7 @@ Ele planeja, estrutura, audita, diagnostica e otimiza campanhas em Meta Ads, Goo
 ## Estrutura
 
 ```
-.claude/agents/gestor-trafego-area45.md   o agente
+.claude/agents/gestor-trafego-f7.md       o agente
 CLAUDE.md                                 regras do repositório (isolamento por cliente, segurança)
 playbooks/
   01-diagnostico-e-otimizacao.md
@@ -33,7 +33,7 @@ ferramentas/
    cp -R clientes/_modelo clientes/nome-do-cliente
    cp clientes/nome-do-cliente/.env.example clientes/nome-do-cliente/.env   # preencha só se for usar APIs
    ```
-   Depois peça: "Use o gestor-trafego-area45 para preencher o briefing do cliente nome-do-cliente".
+   Depois peça: "Use o gestor-trafego-f7 para preencher o briefing do cliente nome-do-cliente".
 3. Exemplos de pedidos:
    - "Monte o plano de campanha de dezembro do cliente padaria-central com R$ 3.000."
    - "Analise este CSV do Gerenciador de Anúncios do cliente clinica-sorriso."

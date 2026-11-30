@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Calculadora de métricas de tráfego pago da Área 45 Marketing.
+"""Calculadora de métricas de tráfego pago da F7 Marketing.
 
 Usa só a biblioteca padrão. Serve para o agente não calcular de cabeça.
 

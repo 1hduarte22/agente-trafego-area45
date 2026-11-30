@@ -1,9 +1,9 @@
-# Instruções do repositório — Agente de Tráfego da Área 45 Marketing
+# Instruções do repositório — Agente de Tráfego da F7 Marketing
 
 Este repositório é a base do gestor de tráfego sênior da agência. **Um único agente atende todos os clientes da agência**, com contexto, dados e credenciais separados por cliente.
 
-- Agência: **Área 45 Marketing** (nome usado pelo agente; altere aqui se mudar).
-- Agente principal: `.claude/agents/gestor-trafego-area45.md`.
+- Agência: **F7 Marketing** (nome usado pelo agente; altere aqui se mudar).
+- Agente principal: `.claude/agents/gestor-trafego-f7.md`.
 - Playbooks: `playbooks/`.
 - Clientes: `clientes/<slug-do-cliente>/`, criados a partir de `clientes/_modelo/`.
 - Ferramentas: `ferramentas/metricas.py` (métricas, metas e projeções).
