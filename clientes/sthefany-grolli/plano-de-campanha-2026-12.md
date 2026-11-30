@@ -106,6 +106,31 @@ python3 ferramentas/metricas.py metas --ticket 1692 --margem 0.6 --fechamento 12
 
 ## 5. Criativos e copy
 
+### Vídeos recebidos em 30/11/2026 e escolha para dezembro
+
+Os 11 vídeos já produzidos substituem a gravação de FEM1 e MAS1. A análise foi feita **pelos títulos**, porque não foi possível assistir aos arquivos daqui. Antes de subir, é preciso conferir o conteúdo falado e escrito na tela (ver checklist abaixo).
+
+| Vídeo | Uso em dezembro | Motivo |
+|---|---|---|
+| 11 · Prazer, sou Sthefany | **Anúncio V1** (código no WhatsApp: V1) | Apresentação e autoridade. Bom para um público que ainda não a conhece. |
+| 05 · Perder cabelo todo dia é normal | **Anúncio V2** (V2) | Educativo e sem afirmar nada sobre quem assiste. Serve para mulheres e homens. |
+| 02 · Aqui não tem protocolo pronto | **Anúncio V3** (V3) | Diferencial (plano individual), mais perto do agendamento. |
+| 09 · Lavar o cabelo todos os dias | **Anúncio V4** (V4) | Quebra de mito, com alto potencial de retenção. |
+| 07 · Coceira e descamação · 08 · Estou aqui para te ajudar | Reserva para janeiro | Bons, mas não precisamos de mais de 4 anúncios com essa verba. |
+| 03 e 04 · Agora já é tarde | Reserva, depois de conferir o conteúdo | Depende de como o tema é tratado. Pode soar como urgência ou medo. |
+| 01 · Seu cabelo começou a cair | **Só orgânico** | "Seu cabelo começou a cair" afirma uma condição de quem assiste, e o Meta tende a reprovar esse tipo de frase em anúncio. |
+| 06 · Gestação | **Só orgânico** | Fala de uma condição específica (gravidez ou pós-parto), um tema sensível para anúncios de saúde. |
+| 10 · Não é mais fácil fazer o transplante | **Só orgânico** | Comparar com um procedimento médico pode ser lido como alegação de resultado e passa do limite de atuação da tricologista. |
+
+O carrossel FEM2 e o depoimento DEP1 ficam para janeiro. As copies FEM1, MAS1 e FEM2 continuam aprovadas e podem ir como texto dos anúncios V1 a V4.
+
+**Checklist de conferência dos 4 vídeos escolhidos**
+- [ ] Nenhuma fala ou legenda com "você tem / você está" ligado a queda ou calvície.
+- [ ] Nenhuma promessa ("resolve", "acaba", "garantido") e nenhum antes/depois ou close de falhas em paciente.
+- [ ] Nenhum "diagnóstico", "doença" ou "tratamento" no sentido médico.
+- [ ] O nome na tela está escrito **Sthefany** (o arquivo do vídeo 11 está como "Stheffany").
+- [ ] Formato vertical 9:16, legenda queimada e duração de até 60 s (se for mais longo, cortar uma versão para anúncio).
+
 ### Regras de conformidade
 
 - Nada de "você tem / você está" ligado a queda, calvície ou condição de saúde.
@@ -179,6 +204,7 @@ Gravar no celular, na vertical, com luz natural e legenda na tela. A tricoscopia
 
 ### Mensagem pré-preenchida do WhatsApp (código por anúncio)
 
+- V1 a V4 (vídeos de dezembro): `Olá! Vi o vídeo e quero agendar uma avaliação capilar. (V1)`, trocando o código pelo do anúncio.
 - FEM1: `Olá! Vi o vídeo e quero agendar uma avaliação capilar. (F1)`
 - FEM2: `Olá! Vi os 4 sinais e quero agendar uma avaliação. (F2)`
 - MAS1: `Olá! Vi o vídeo sobre saúde capilar masculina e quero agendar. (M1)`
@@ -298,7 +324,8 @@ As linhas a partir de "Avaliações realizadas" foram calculadas em Python sobre
 
 **Checklist antes de ir ao ar (precisa de "sim" explícito da cliente)**
 - [x] Aprovação das 4 copies de dezembro (30/11/2026).
-- [ ] Gravação de FEM1 e MAS1 e escolha do depoimento para DEP1, com autorização por escrito.
+- [x] Vídeos recebidos (30/11/2026). Escolhidos V1 a V4.
+- [ ] Conferência dos 4 vídeos pelo checklist da seção 5.
 - [ ] Saudação automática, mensagem de recesso e etiquetas no WhatsApp Business.
 - [ ] Planilha de leads criada.
 - [ ] Limite de gastos de R$ 500,00 configurado na campanha.
