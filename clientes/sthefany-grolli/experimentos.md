@@ -1,4 +1,4 @@
-# Experimentos e resultados — Stheffany Grolli
+# Experimentos e resultados — Sthefany Grolli
 
 | ID | Início | Fim | Hipótese | Variável testada | Métrica de sucesso | Critério de decisão | Resultado | Decisão |
 |---|---|---|---|---|---|---|---|---|
