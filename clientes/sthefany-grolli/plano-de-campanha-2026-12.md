@@ -108,28 +108,32 @@ python3 ferramentas/metricas.py metas --ticket 1692 --margem 0.6 --fechamento 12
 
 ### Vídeos recebidos em 30/11/2026 e escolha para dezembro
 
-Os 11 vídeos já produzidos substituem a gravação de FEM1 e MAS1. A análise foi feita **pelos títulos**, porque não foi possível assistir aos arquivos daqui. Antes de subir, é preciso conferir o conteúdo falado e escrito na tela (ver checklist abaixo).
+Os 11 vídeos já produzidos substituem a gravação de FEM1 e MAS1. A revisão foi feita por **quadros a cada 2,5 s de cada vídeo** (imagem, textos na tela e legendas visíveis). O áudio completo não foi transcrito, então frases faladas fora das legendas não foram conferidas.
 
-| Vídeo | Uso em dezembro | Motivo |
-|---|---|---|
-| 11 · Prazer, sou Sthefany | **Anúncio V1** (código no WhatsApp: V1) | Apresentação e autoridade. Bom para um público que ainda não a conhece. |
-| 05 · Perder cabelo todo dia é normal | **Anúncio V2** (V2) | Educativo e sem afirmar nada sobre quem assiste. Serve para mulheres e homens. |
-| 02 · Aqui não tem protocolo pronto | **Anúncio V3** (V3) | Diferencial (plano individual), mais perto do agendamento. |
-| 09 · Lavar o cabelo todos os dias | **Anúncio V4** (V4) | Quebra de mito, com alto potencial de retenção. |
-| 07 · Coceira e descamação · 08 · Estou aqui para te ajudar | Reserva para janeiro | Bons, mas não precisamos de mais de 4 anúncios com essa verba. |
-| 03 e 04 · Agora já é tarde | Reserva, depois de conferir o conteúdo | Depende de como o tema é tratado. Pode soar como urgência ou medo. |
-| 01 · Seu cabelo começou a cair | **Só orgânico** | "Seu cabelo começou a cair" afirma uma condição de quem assiste, e o Meta tende a reprovar esse tipo de frase em anúncio. |
-| 06 · Gestação | **Só orgânico** | Fala de uma condição específica (gravidez ou pós-parto), um tema sensível para anúncios de saúde. |
-| 10 · Não é mais fácil fazer o transplante | **Só orgânico** | Comparar com um procedimento médico pode ser lido como alegação de resultado e passa do limite de atuação da tricologista. |
+| Vídeo | Duração | Uso em dezembro | O que a revisão mostrou |
+|---|---|---|---|
+| 11 · Prazer, sou Sthefany | 46 s | **Anúncio V1** | Apresentação, formação (Academia Brasileira de Tricologia, biomedicina), Cascavel-PR, "plano individualizado". Sem promessa. Termina pedindo dúvidas nos comentários: no anúncio, o botão leva ao WhatsApp. |
+| 02 · Aqui não tem protocolo pronto | 65 s | **Anúncio V2** | Conversa → tricoscopia → plano específico, "cada couro cabeludo responde de uma maneira diferente". É o melhor alinhado com a oferta. |
+| 05 · Perder cabelo todo dia é normal | 68 s | **Anúncio V3** | Educativo com maquete do fio, "100 a 150 fios por dia", sinais de alerta. Atenção à frase "se você sentiu algum desses sinais… algo está errado": é condicional e normalmente passa, mas é o trecho com mais risco. |
+| 03 · Agora já é tarde | 33 s | **Anúncio V4** | Curto e emocional: "tem gente que passa anos escondendo atrás de um boné", "mesmo quando não dá para voltar ao cabelo que tinha antes, dá para entender o que está acontecendo". É honesto e não promete resultado. |
+| 04 · Agora já é tarde | 33 s | Não usar | Parece ser uma cópia do 03 (mesma duração e tamanho). |
+| 08 · Estou aqui para te ajudar | 60 s | Reserva para janeiro | Autoestima e confiança, sem promessa. Bom para remarketing. |
+| 09 · Lavar o cabelo todos os dias | 101 s | Reserva para janeiro, **com corte** | Ótimo formato de perguntas (lavar todo dia, boné causa calvície, avaliação dói). Longo demais e cita "resultado a partir de 6 meses". Cortar uma versão de 30 a 45 s só com os mitos. |
+| 01 · Seu cabelo começou a cair? | 66 s | **Só orgânico** (ou trocar a abertura) | O conteúdo é bom (observar → tricoscopia → "tratar o fio não resolve"), mas a abertura "Seu cabelo começou a cair?" insinua uma condição de quem assiste, o que o Meta tende a reprovar. Com outra frase de abertura, vira candidato para janeiro. |
+| 06 · Gestação | 71 s | **Só orgânico** | Abre com "Seu cabelo cai na gestação?" (atributo pessoal) e fala de eflúvio pós-parto. |
+| 07 · Coceira e descamação | 50 s | **Só orgânico** | Cita dermatite seborreica, psoríase e "patologia", e chama a tricoscopia de "o melhor exame". Nomear doenças passa do limite da tricologista e da política de saúde. |
+| 10 · Não é mais fácil fazer o transplante? | 71 s | **Só orgânico** | Compara com um procedimento médico ("você está sendo enganado", "abrir caminho para novas falhas"). Risco de reprovação e de questionamento ético. |
+
+**Observações gerais**
+- O nome aparece na tela como **"Sthéfany Grolli"**, com acento, em todos os vídeos. Vale confirmar se é essa a grafia oficial e usar a mesma nos anúncios.
+- O cartão final dos vídeos já tem o WhatsApp e "Agende sua consulta capilar", o que combina com o destino da campanha.
+- Formato 1080×1920 (9:16), legenda queimada: pronto para Reels e Stories.
 
 O carrossel FEM2 e o depoimento DEP1 ficam para janeiro. As copies FEM1, MAS1 e FEM2 continuam aprovadas e podem ir como texto dos anúncios V1 a V4.
 
-**Checklist de conferência dos 4 vídeos escolhidos**
-- [ ] Nenhuma fala ou legenda com "você tem / você está" ligado a queda ou calvície.
-- [ ] Nenhuma promessa ("resolve", "acaba", "garantido") e nenhum antes/depois ou close de falhas em paciente.
-- [ ] Nenhum "diagnóstico", "doença" ou "tratamento" no sentido médico.
-- [ ] O nome na tela está escrito **Sthefany** (o arquivo do vídeo 11 está como "Stheffany").
-- [ ] Formato vertical 9:16, legenda queimada e duração de até 60 s (se for mais longo, cortar uma versão para anúncio).
+**Checklist antes de subir**
+- [ ] Ouvir os 4 escolhidos uma vez para confirmar que não há, na fala, promessa de resultado ou "você tem / você está" ligado a queda.
+- [ ] Confirmar a grafia "Sthéfany" × "Sthefany".
 
 ### Regras de conformidade
 
