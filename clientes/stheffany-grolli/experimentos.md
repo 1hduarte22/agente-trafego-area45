@@ -2,13 +2,12 @@
 
 | ID | Início | Fim | Hipótese | Variável testada | Métrica de sucesso | Critério de decisão | Resultado | Decisão |
 |---|---|---|---|---|---|---|---|---|
-| T1 | — | — | Vídeo com a Stheffany falando gera agendamento mais barato que estático | Reels × estático | Custo por agendamento | Diferença ≥ 30% em 15 dias ou R$ 600,00 | — | — |
+| T1 | — | — | Depoimento gera agendamento mais barato que vídeo educativo | DEP1 × FEM1/MAS1 | Custo por agendamento | Sinal ao fim do mês (verba baixa) | — | — |
 | T2 | — | — | Ângulo masculino tem custo por conversa menor | Criativos FEM × MAS | Custo por conversa e taxa de agendamento | Ajustar mix após 15 dias | — | — |
-| T3 | — | — | Oferecer 2 horários concretos aumenta agendamento | Roteiro de atendimento | Conversa → agendamento | Melhora ≥ 5 p.p. em 50 conversas | — | — |
-| T4 | — | — | Google Pesquisa traz agendamento mais barato que Meta (fase 2) | Plataforma | Custo por agendamento | 30 dias | — | — |
+| T3 | — | — | Medir a taxa real avaliação → pacote | — | Planilha de leads | Todas as avaliações de dezembro | — | — |
 
 ## Próximas ações
 - [ ] Respostas às perguntas da seção 12 do plano
-- [ ] Gravar Reels FEM1 e MAS1
+- [ ] Gravar Reels FEM1 e MAS1 e escolher depoimento autorizado (DEP1)
 - [ ] Configurar WhatsApp Business, etiquetas e planilha de leads
 - [ ] Criar campanha pausada e pedir aprovação

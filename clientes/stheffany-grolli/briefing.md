@@ -7,17 +7,19 @@
 ## 1. Identificação
 - Empresa / marca: Stheffany Grolli
 - Segmento: saúde capilar (feminina e masculina)
-- Cidade e região de atuação: Cascavel-PR
-- Site e redes: [PENDENTE] (Instagram, site, Perfil da Empresa no Google)
+- Cidade e região de atuação: Cascavel-PR (atende cidades vizinhas, mas o foco agora é Cascavel)
+- Site e redes: tem Instagram, site e Perfil da Empresa no Google (links [PENDENTE]).
 - Contato do cliente para aprovações: [PENDENTE]
-- Formação e registro profissional: [PENDENTE] (médica dermatologista, biomédica, farmacêutica, tricologista ou terapeuta capilar? Define as regras de publicidade do conselho que se aplicam.)
+- Formação e registro profissional: tricologista / terapeuta capilar, com biomedicina em andamento. Sem conselho profissional por enquanto: não anunciar diagnóstico, doença ou prescrição.
+- Grafia do nome: [PENDENTE] o papel timbrado usa "Sthefany Grolli".
 
 ## 2. Oferta
-- Produtos ou serviços prioritários: consulta / avaliação capilar como porta de entrada; tratamentos na sequência. [PENDENTE] lista de serviços e protocolos.
-- Ticket médio (R$): [HIPÓTESE] consulta R$ 250,00; tratamento ou pacote R$ 1.200,00.
+- Produtos ou serviços prioritários: avaliação capilar com tricoscopia como porta de entrada; pacotes de 4, 8 ou 12 sessões de terapia capilar; home care (Previa e Sevres).
+- Tabela de preços: feminino avulsa R$ 520,00 · 4 sessões R$ 1.872,00 · 8 R$ 3.536,00 · 12 R$ 5.184,00 (pix). Masculino avulsa R$ 420,00 · 4 R$ 1.512,00 · 8 R$ 2.856,00 · 12 R$ 4.183,20 (pix). No cartão, desconto menor (5% a 8%). Home care de R$ 130,00 a R$ 190,00.
+- Ticket médio (R$): [HIPÓTESE] R$ 1.692,00 (média dos pacotes de 4 sessões no pix). Valor da primeira avaliação [PENDENTE].
 - Margem de contribuição antes da mídia (%): [HIPÓTESE] 60%.
-- Diferenciais competitivos: atende público feminino e masculino. [PENDENTE] equipamentos (tricoscopia?), tempo de consulta, formação, estrutura.
-- Sazonalidade relevante: dezembro com festas e fim de ano; janeiro com férias e menor agenda. [HIPÓTESE] queda sazonal de outono (mar–mai) aumenta a procura.
+- Diferenciais competitivos: atende mulheres e homens, faz tricoscopia e tem depoimentos reais autorizados.
+- Sazonalidade relevante: recesso no fim de dezembro, com retorno na primeira semana de janeiro (datas exatas [PENDENTE]). [HIPÓTESE] queda sazonal de outono (mar–mai) aumenta a procura.
 
 ## 3. Público
 - Público consumidor: mulheres e homens de Cascavel e região, [HIPÓTESE] 25 a 60 anos, que notam queda, afinamento ou alterações no couro cabeludo.
@@ -25,25 +27,25 @@
 - Objeções mais comuns: [HIPÓTESE] preço, "isso é normal", vergonha de procurar ajuda (principalmente homens), descrença após tentativas anteriores.
 
 ## 4. Comercial e operação
-- Processo comercial: WhatsApp → agendamento da consulta → consulta → proposta de tratamento.
+- Processo comercial: WhatsApp → agendamento da avaliação → avaliação com tricoscopia → proposta de pacote.
 - CRM usado: [PENDENTE] (sugestão inicial: etiquetas do WhatsApp Business + planilha).
-- Tempo médio de resposta ao lead: [PENDENTE]. Meta: até 15 min em horário comercial.
-- Taxa de fechamento lead → agendamento (%): [PENDENTE]. Hipótese de planejamento: 12%.
-- Capacidade de atendimento: [PENDENTE] consultas por semana.
+- Tempo médio de resposta ao lead: até 5 min (a clínica ou a própria Stheffany).
+- Taxa de fechamento: não é medida hoje. Hipóteses de planejamento: conversa → agendamento 12%; avaliação → pacote 35%.
+- Capacidade de atendimento: 5 avaliações por semana.
 
 ## 5. Verba e metas
-- Orçamento mensal de mídia (R$): [PENDENTE] "orçamento baixo". Plano feito com [HIPÓTESE] R$ 1.500,00/mês (R$ 50,00/dia) e alternativa mínima de R$ 900,00/mês.
-- Limite máximo aprovado (R$): [PENDENTE]
-- Meta principal: agendamentos de consulta.
-- CPA máximo por agendamento: R$ 150,00 no equilíbrio só da consulta; R$ 870,00 considerando consulta + pacote (ver plano, seção 2).
+- Orçamento mensal de mídia (R$): R$ 500,00.
+- Limite máximo aprovado (R$): R$ 500,00/mês.
+- Meta principal: agendamentos de avaliação (6 a 8 em dezembro).
+- CPA máximo de equilíbrio por pacote de 4 sessões: R$ 1.015,20. Meta operacional: custo por agendamento abaixo de R$ 100,00.
 
 ## 6. Histórico e concorrência
-- Campanhas anteriores e resultados: [PENDENTE]
+- Campanhas anteriores e resultados: a cliente não sabe mensurar.
 - O que já foi testado e não funcionou: [PENDENTE]
 - Principais concorrentes: [PENDENTE] (levantar na Biblioteca de Anúncios da Meta: "tricologia Cascavel", "terapia capilar Cascavel").
 
 ## 7. Rastreamento e contas
-- Contas de anúncio (IDs, sem tokens): [PENDENTE]
+- Contas de anúncio (IDs, sem tokens): tem conta de anúncios (ID [PENDENTE]).
 - Pixel / CAPI: [PENDENTE]
 - GA4 / GTM: [PENDENTE]
 - Conversões offline ou integração com CRM: não existe. Proposta no plano, seção 7.
