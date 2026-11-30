@@ -1,0 +1,19 @@
+# Credenciais e segredos (por cliente e globais)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+credenciais*.json
+service-account*.json
+
+# Dados brutos dos clientes (exportações, planilhas, prints)
+clientes/*/dados/
+
+# Sistema
+.DS_Store
+__pycache__/
+*.pyc
