@@ -55,4 +55,4 @@
 ## 8. Estratégias aprovadas
 | Data | Estratégia | Aprovado por |
 |---|---|---|
-| — | Plano de dezembro/2026 em `plano-de-campanha-2026-12.md` aguardando aprovação | — |
+| 30/11/2026 | Plano de dez/2026 (v3) e conteúdo dos anúncios em `plano-de-campanha-2026-12.md` | Duarte (F7) |

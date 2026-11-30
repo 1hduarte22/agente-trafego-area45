@@ -1,7 +1,7 @@
 # Plano de campanha — Sthefany Grolli — Agendamentos de avaliação capilar (dez/2026)
 
 Modo de atuação: **Estrategista + Gestor de tráfego + Copywriter**.
-Versão 3, de 30/11/2026, revisada com as respostas da cliente (verba, preços, valor da avaliação, capacidade, formação, grafia do nome e datas do recesso). Status: **proposta, aguardando aprovação**. Nada foi publicado em conta de anúncio.
+Versão 3, de 30/11/2026, revisada com as respostas da cliente (verba, preços, valor da avaliação, capacidade, formação, grafia do nome e datas do recesso). Status: **conteúdo aprovado por Duarte em 30/11/2026**; campanha ainda não criada. Nada foi publicado em conta de anúncio.
 
 > Legenda: **[FATO]** informado pela cliente · **[HIPÓTESE]** suposição a confirmar · **[ESTIMATIVA]** número calculado a partir de hipóteses · **[RECOMENDAÇÃO]** decisão proposta.
 
@@ -297,7 +297,7 @@ As linhas a partir de "Avaliações realizadas" foram calculadas em Python sobre
 **Informações da cliente:** completas. Margem mantida em 60% e o valor da avaliação **não é abatido** do pacote, como a projeção já considera.
 
 **Checklist antes de ir ao ar (precisa de "sim" explícito da cliente)**
-- [ ] Aprovação das 4 copies de dezembro.
+- [x] Aprovação das 4 copies de dezembro (30/11/2026).
 - [ ] Gravação de FEM1 e MAS1 e escolha do depoimento para DEP1, com autorização por escrito.
 - [ ] Saudação automática, mensagem de recesso e etiquetas no WhatsApp Business.
 - [ ] Planilha de leads criada.
